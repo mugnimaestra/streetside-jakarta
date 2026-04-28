@@ -1,0 +1,6 @@
+# Local development secrets — copy to .dev.vars and fill in.
+# .dev.vars is gitignored. Production values live in Cloudflare Worker secrets
+# (set via `wrangler secret put NAME`).
+
+MOLECOOL_CLIENT_SECRET=
+REFRESH_SECRET=

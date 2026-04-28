@@ -1,0 +1,18 @@
+{
+	"name": "streetside",
+	"main": ".svelte-kit/cloudflare/_worker.js",
+	"compatibility_flags": ["nodejs_compat"],
+	"compatibility_date": "2026-04-04",
+	"workers_dev": true,
+	"placement": { "mode": "smart" },
+	"assets": {
+		"binding": "ASSETS",
+		"directory": ".svelte-kit/cloudflare"
+	},
+	"kv_namespaces": [
+		{ "binding": "CACHE", "id": "1ac7a520dcb34defaf1fa411f3770364" }
+	],
+	"routes": [
+		{ "pattern": "streetside.mugnimaestra.dev", "custom_domain": true }
+	]
+}

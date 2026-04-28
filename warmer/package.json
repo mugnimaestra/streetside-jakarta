@@ -1,0 +1,9 @@
+{
+	"name": "streetside-warmer",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Cron worker that keeps Streetside's KV camera cache warm",
+	"devDependencies": {
+		"@cloudflare/workers-types": "^4.20260404.1"
+	}
+}

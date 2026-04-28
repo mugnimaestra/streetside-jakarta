@@ -1,0 +1,28 @@
+# Streetside Jakarta
+
+> A real-time directory of 1,280 public CCTV street cameras in Jakarta, Indonesia. Live HLS video transmissions from 8 neighborhoods (Jakarta Pusat, Jakarta Selatan, Jakarta Barat, Jakarta Utara, Jakarta Timur, Kepulauan Seribu, and others), updated continuously. Independent project — not affiliated with Microsoft Streetside or the Bing Maps imagery product.
+
+Streetside is an editorial frontend for Jakarta's public street camera network. The dataset is sourced from official DKI Jakarta government CCTV feeds via the Molecool API. We provide free public access with no tracking, no accounts, and no ads.
+
+## Pages
+
+- [Index](https://streetside.mugnimaestra.dev/): The full directory of currently transmitting cameras with search and neighborhood filters
+- [Nearby](https://streetside.mugnimaestra.dev/nearby): Personalized — twenty cameras nearest your geolocation, ranked by straight-line distance
+- [Atlas](https://streetside.mugnimaestra.dev/map): Interactive map view of every active camera
+
+## About
+
+- [About](https://streetside.mugnimaestra.dev/about): Mission, methodology, and who runs Streetside
+- [Data Sources](https://streetside.mugnimaestra.dev/data-sources): Where the data comes from, refresh cadence, attribution
+- [Privacy](https://streetside.mugnimaestra.dev/privacy): What we collect (almost nothing), geolocation handling, ethics
+- [Changes](https://streetside.mugnimaestra.dev/changes): Dated log of additions and reworks to the site
+
+## API
+
+- [/api/cameras](https://streetside.mugnimaestra.dev/api/cameras): JSON array of all active cameras (id, name, address, coordinates)
+- [/api/cameras/{id}](https://streetside.mugnimaestra.dev/api/cameras/123): Detail for one camera including HLS stream URL
+
+## Optional
+
+- Each camera has its own page at `/camera/{id}` with the live HLS player, coordinates, address, and editorial context
+- Sitemap: https://streetside.mugnimaestra.dev/sitemap.xml

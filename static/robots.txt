@@ -1,0 +1,118 @@
+# Streetside Jakarta — robots.txt
+# https://streetside.mugnimaestra.dev
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /internal/
+Disallow: /img/
+Disallow: /stream/
+
+# AI training crawlers — explicitly allowed (we want citations)
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /api/
+Disallow: /img/
+Disallow: /stream/
+
+# === Additional AI search & assistants — explicitly welcome ===
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Mistral-AI-Bot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+# Cloudflare AI content signals
+# search=yes,ai-input=yes,ai-train=yes
+
+Sitemap: https://streetside.mugnimaestra.dev/sitemap.xml
